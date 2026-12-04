@@ -1,0 +1,36 @@
+# Merge with your existing compose:  docker compose -f docker-compose.yml -f deploy/docker-compose.postgres.yml up -d
+# Set POSTGRES_PASSWORD (and BACKUP_* below) in a .env file that is NOT committed.
+services:
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: clinic
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+      POSTGRES_DB: clinicdb
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck: {test: ["CMD-SHELL", "pg_isready -U clinic -d clinicdb"], interval: 5s, retries: 10}
+
+  app:
+    environment:
+      DATABASE_URL: postgresql+psycopg://clinic:${POSTGRES_PASSWORD}@db:5432/clinicdb
+    depends_on: {db: {condition: service_healthy}}
+
+  backup:            # nightly dump + retention (see scripts/backup.py)
+    build: .
+    command: python -m scripts.backup --loop
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgresql+psycopg://clinic:${POSTGRES_PASSWORD}@db:5432/clinicdb
+      PGPASSWORD: ${POSTGRES_PASSWORD}
+      BACKUP_DIR: /backups
+      BACKUP_KEEP_DAILY: 14
+      BACKUP_KEEP_WEEKLY: 8
+      BACKUP_KEY: ${BACKUP_KEY:-}            # passphrase: encrypts dumps (recommended: dumps contain PHI)
+      BACKUP_S3_BUCKET: ${BACKUP_S3_BUCKET:-}  # optional off-site copy
+    volumes: [backups:/backups]
+    depends_on: {db: {condition: service_healthy}}
+
+volumes:
+  pgdata:
+  backups:

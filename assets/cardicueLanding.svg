@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    
+    <style>
+      .blue-fill { fill: #1D5BD6; }
+      .blue-tint { fill: #1D5BD6; fill-opacity: 0.14; }
+      .white-fill { fill: #FFFFFF; }
+      .blue-stroke { stroke: #1D5BD6; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+      .blue-dashed { stroke: #1D5BD6; stroke-width: 1.4; stroke-dasharray: 4 4; stroke-linecap: round; fill: none; }
+    </style>
+  </defs>
+
+  
+  <rect width="600" height="400" class="white-fill" />
+
+  
+  <path d="M 142 115 A 95 95 0 0 0 135 202" class="blue-dashed" />
+  <path d="M 412 132 A 95 95 0 0 1 416 195" class="blue-dashed" />
+
+  
+  <rect x="158" y="62" width="128" height="32" rx="3" class="blue-dashed" />
+  <g class="blue-tint">
+    <circle cx="177" cy="78" r="5" />
+    <circle cx="195" cy="78" r="5" />
+    <circle cx="213" cy="78" r="5" />
+    <circle cx="231" cy="78" r="5" />
+    <circle cx="249" cy="78" r="5" />
+    <circle cx="267" cy="78" r="5" />
+  </g>
+
+  
+  <g transform="translate(262, 122)">
+    <path d="M -5 -26 L 5 -26 L 7 -19 A 20 20 0 0 1 13 -16 L 19 -19 L 25 -13 L 21 -7 A 20 20 0 0 1 23 -1 L 29 1 L 29 9 L 22 11 A 20 20 0 0 1 19 17 L 23 23 L 17 29 L 11 25 A 20 20 0 0 1 5 27 L 3 34 L -5 34 L -7 27 A 20 20 0 0 1 -13 25 L -19 29 L -25 23 L -21 17 A 20 20 0 0 1 -23 11 L -30 9 L -30 1 L -23 -1 A 20 20 0 0 1 -21 -7 L -25 -13 L -19 -19 L -13 -16 A 20 20 0 0 1 -7 -19 Z" class="blue-fill" transform="translate(0, -4)" />
+    <circle cx="0" cy="0" r="9" class="white-fill" />
+  </g>
+
+  
+  <g transform="translate(372, 98)">
+    <circle cx="0" cy="0" r="28" class="blue-dashed" />
+    <g transform="rotate(-45)">
+      <circle cx="-6" cy="0" r="7" fill="none" stroke="#1D5BD6" stroke-width="4" />
+      <path d="M 1 0 L 18 0 M 12 0 L 12 6 M 17 0 L 17 6" stroke="#1D5BD6" stroke-width="4" stroke-linecap="round" />
+    </g>
+  </g>
+
+  
+  <g transform="translate(112, 260)">
+    <path d="M 24 85 C 4 55 0 25 2 0 C 12 12 22 16 32 14 C 28 38 26 62 24 85 Z" class="blue-tint" />
+    <path d="M 24 85 L 14 25" class="blue-stroke" fill="none" />
+  </g>
+
+  
+  <g transform="translate(212, 180)">
+    <rect x="0" y="0" width="184" height="165" rx="2" class="blue-tint" />
+    
+    
+    <rect x="16" y="18" width="152" height="22" rx="2" class="white-fill" />
+    <polyline points="24,29 44,29 49,21 56,37 62,29 96,29" fill="none" class="blue-stroke" />
+
+    
+    <rect x="16" y="49" width="152" height="22" rx="2" class="white-fill" />
+    <line x1="25" y1="60" x2="86" y2="60" stroke="#1D5BD6" stroke-width="4.5" stroke-linecap="round" />
+
+    
+    <rect x="16" y="80" width="152" height="22" rx="2" class="white-fill" />
+    <line x1="25" y1="91" x2="108" y2="91" stroke="#1D5BD6" stroke-width="4.5" stroke-linecap="round" />
+
+    
+    <rect x="44" y="122" width="102" height="21" rx="2" class="blue-fill" />
+  </g>
+
+  
+  <g id="doctor">
+    
+    <path d="M 164 337 L 185 337 L 185 345 L 156 345 C 156 340 160 337 164 337 Z" class="blue-fill" />
+    <path d="M 197 337 L 218 337 C 222 337 226 340 226 345 L 197 345 Z" class="blue-fill" />
+
+    
+    <polygon points="166,282 186,282 184,337 166,337" class="blue-fill" />
+    <polygon points="194,282 214,282 214,337 196,337" class="blue-fill" />
+
+    
+    <polygon points="181,182 199,182 204,225 176,225" class="blue-tint" />
+    <polygon points="190,187 193,192 190,212 187,192" class="blue-fill" />
+
+    
+    <path d="M 178 184 L 166 190 L 160 282 L 220 282 L 213 190 L 202 184 L 190 218 Z" class="white-fill blue-stroke" />
+    
+    <line x1="190" y1="218" x2="190" y2="282" class="blue-stroke" />
+
+    
+    <polyline points="178,184 174,199 182,203 190,218" fill="none" class="blue-stroke" />
+    <polyline points="202,184 206,199 198,203 190,218" fill="none" class="blue-stroke" />
+
+    
+    <path d="M 213 190 L 231 206 L 245 188 L 253 194 L 234 218 C 231 221 227 221 224 218 L 214 210" class="white-fill blue-stroke" />
+    
+    <rect x="250" y="174" width="12" height="12" rx="1.5" class="white-fill blue-stroke" />
+    <path d="M 246 188 L 254 179 C 255 178 257 179 256 181 L 251 187 L 255 189 C 256 191 254 194 251 193 L 246 191 Z" class="white-fill blue-stroke" />
+
+    
+    <path d="M 166 190 L 151 221 C 149 225 149 229 152 233 L 169 253 L 175 248 L 162 227 L 166 212" class="white-fill blue-stroke" />
+
+    
+    <path d="M 166 248 L 180 248 L 180 259 C 180 262 178 264 175 264 L 171 264 C 168 264 166 262 166 259 Z" class="white-fill blue-stroke" />
+    <path d="M 200 248 L 214 248 L 214 259 C 214 262 212 264 209 264 L 205 264 C 202 264 200 262 200 259 Z" class="white-fill blue-stroke" />
+
+    
+    <path d="M 181 183 C 175 190 174 202 178 212" fill="none" class="blue-stroke" />
+    <circle cx="178" cy="215" r="3.5" class="white-fill blue-stroke" />
+    <path d="M 199 183 C 205 190 206 198 204 205" fill="none" class="blue-stroke" />
+    <path d="M 199 216 L 199 209 C 199 204 208 204 208 209 L 208 216" fill="none" class="blue-stroke" />
+
+    
+    <rect x="184" y="174" width="12" height="10" class="white-fill blue-stroke" />
+
+    
+    <circle cx="173" cy="162" r="3" class="white-fill blue-stroke" />
+    <circle cx="207" cy="162" r="3" class="white-fill blue-stroke" />
+    <rect x="174" y="142" width="32" height="36" rx="16" class="white-fill blue-stroke" />
+
+    
+    <path d="M 174 160 L 174 152 C 174 142 181 137 190 137 C 199 137 207 142 207 152 L 207 160 L 205 160 C 204 152 199 149 190 149 C 181 149 176 152 175 160 Z" class="blue-fill" />
+  </g>
+
+  
+  <g id="plant-security">
+    
+    <line x1="382" y1="274" x2="382" y2="306" class="blue-stroke" />
+
+    
+    <path d="M 382 304 C 370 304 358 296 356 286 C 368 285 378 292 382 304 Z" class="blue-fill" />
+    <path d="M 382 304 C 394 304 406 296 408 286 C 396 285 386 292 382 304 Z" class="blue-fill" />
+
+    
+    <rect x="351" y="304" width="62" height="8" class="white-fill blue-stroke" />
+    <polygon points="356,312 408,312 402,345 362,345" class="blue-fill" />
+
+    
+    <circle cx="382" cy="248" r="27" class="white-fill blue-stroke" />
+    <circle cx="382" cy="248" r="22" fill="none" stroke="#1D5BD6" stroke-width="1" />
+
+    
+    <path d="M 375 245 L 375 240 A 7 7 0 0 1 389 240 L 389 245" fill="none" stroke="#1D5BD6" stroke-width="3" stroke-linecap="round" />
+    <rect x="371" y="245" width="22" height="17" rx="3" class="blue-fill" />
+    <circle cx="382" cy="253" r="2.2" class="white-fill" />
+
+    
+    <circle cx="428" cy="280" r="14" class="blue-fill" />
+    <path d="M 428 274 L 428 286 M 422 280 L 434 280" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+  </g>
+
+  
+  <line x1="100" y1="345" x2="465" y2="345" class="blue-stroke" />
+</svg>
